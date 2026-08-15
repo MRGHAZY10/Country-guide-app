@@ -264,7 +264,7 @@ const findCountry = async (countryName) => {
   ]);
 
   if (blockedQueries.has(query)) {
-    throw new Error("The input field cannot be empty");
+    throw new Error("The input field cannot be empty (FREE PALESTINE🇵🇸🇵🇸🇵🇸)");
   }
 
   const palestineAliases = new Set([
